@@ -1,5 +1,5 @@
 import React from 'react';
-import { Lightbulb, Wrench, RefreshCw, GraduationCap, Award, Compass, Microchip } from 'lucide-react';
+import { Lightbulb, Wrench, RefreshCw, GraduationCap, Award, Compass } from 'lucide-react';
 import { educationData } from '../data/experience';
 
 export const About: React.FC = () => {

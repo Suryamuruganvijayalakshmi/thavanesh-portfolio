@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
-import { X, ExternalLink, Github, Cpu, Layers, Wrench, AlertTriangle, CheckCircle, Radio, Sparkles } from 'lucide-react';
-import { Project } from '../types';
+import { X, ExternalLink, Cpu, Layers, Wrench, AlertTriangle, CheckCircle, Sparkles } from 'lucide-react';
+import type { Project } from '../types';
 import { ProjectGraphic } from './ProjectGraphic';
+import { GithubIcon } from './SocialIcons';
 
 interface ProjectModalProps {
   project: Project | null;
@@ -250,13 +251,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                   rel="noopener noreferrer"
                   className="flex-1 sm:flex-initial inline-flex items-center justify-center space-x-2 px-6 py-2.5 rounded-full bg-brand-black text-white text-xs font-medium hover:bg-slate-800 transition-all shadow-sm"
                 >
-                  <Github className="w-4 h-4" />
+                  <GithubIcon className="w-4 h-4" />
                   <span>View Repository</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               ) : (
                 <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-slate-100 text-slate-600 text-xs font-mono border border-slate-200">
-                  <Github className="w-4 h-4 text-slate-400" />
+                  <GithubIcon className="w-4 h-4 text-slate-400" />
                   <span>Source Repo: [Protected / Academic Benchmark]</span>
                 </div>
               )}

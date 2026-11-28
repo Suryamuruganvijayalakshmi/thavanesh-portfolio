@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Github, Linkedin, Mail, FileText, Cpu, Radio, Sparkles, Check, Copy } from 'lucide-react';
+import { ArrowUpRight, Mail, FileText, Cpu, Radio, Sparkles, Check } from 'lucide-react';
 import portraitImg from '../assets/thavanesh.png';
+import { GithubIcon, LinkedinIcon } from './SocialIcons';
 
 interface HeroProps {
   onOpenResume?: () => void;
@@ -127,7 +128,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               className="group flex items-center justify-between md:justify-end space-x-3 px-4 py-2.5 rounded-full bg-white border border-slate-200 hover:border-slate-400 hover:bg-slate-50 transition-all shadow-sm text-slate-700 hover:text-brand-black text-xs font-medium"
             >
               <span className="order-2 md:order-1">GitHub</span>
-              <Github className="w-4 h-4 order-1 md:order-2 text-slate-500 group-hover:text-brand-black transition-colors" />
+              <GithubIcon className="w-4 h-4 order-1 md:order-2 text-slate-500 group-hover:text-brand-black transition-colors" />
             </a>
 
             {/* LinkedIn */}
@@ -138,7 +139,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               className="group flex items-center justify-between md:justify-end space-x-3 px-4 py-2.5 rounded-full bg-white border border-slate-200 hover:border-slate-400 hover:bg-slate-50 transition-all shadow-sm text-slate-700 hover:text-brand-black text-xs font-medium"
             >
               <span className="order-2 md:order-1">LinkedIn</span>
-              <Linkedin className="w-4 h-4 order-1 md:order-2 text-blue-600 transition-colors" />
+              <LinkedinIcon className="w-4 h-4 order-1 md:order-2 text-blue-600 transition-colors" />
             </a>
 
             {/* Email with copy confirmation */}

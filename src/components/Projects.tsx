@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Cpu, Layers } from 'lucide-react';
+import { ArrowUpRight, Layers } from 'lucide-react';
 import { projectsData } from '../data/projects';
-import { Project } from '../types';
+import type { Project } from '../types';
 import { ProjectGraphic } from './ProjectGraphic';
 import { ProjectModal } from './ProjectModal';
 
