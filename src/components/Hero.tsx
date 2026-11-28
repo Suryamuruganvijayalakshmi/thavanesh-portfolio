@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Mail, FileText, Cpu, Radio, Sparkles, Check } from 'lucide-react';
+import { ArrowUpRight, Mail, FileText, Cpu, Check } from 'lucide-react';
 import portraitImg from '../assets/thavanesh.png';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 
@@ -20,13 +20,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] sm:min-h-screen pt-20 sm:pt-24 md:pt-28 pb-10 sm:pb-12 flex flex-col justify-between overflow-hidden bg-white select-none"
+      className="relative min-h-[92vh] sm:min-h-screen pt-20 sm:pt-24 md:pt-28 pb-4 sm:pb-8 flex flex-col justify-between overflow-hidden bg-white select-none"
     >
       {/* Subtle background tech ambient lines */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.035] bg-circuit-grid" />
       
       {/* Top Banner / Giant Typography Container */}
-      <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-8 pt-2 sm:pt-6 text-center z-10">
+      <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-8 pt-2 sm:pt-4 text-center z-10">
         {/* Massive Outlined + Filled Name Header (Exact match to DYMAS ALFIN reference) */}
         <h1 className="font-display font-extrabold uppercase tracking-tight text-[11vw] xs:text-[10vw] sm:text-[9.5vw] md:text-[8.5vw] lg:text-[110px] leading-[0.92] flex flex-wrap items-center justify-center gap-x-2 xs:gap-x-3 sm:gap-x-6 select-none">
           <span className="stroke-text tracking-tight transition-transform duration-500 hover:scale-[1.01]">
@@ -42,7 +42,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
       <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-8 mt-2 sm:mt-0 flex-1 grid grid-cols-1 md:grid-cols-12 items-end z-20 gap-y-8 md:gap-y-0">
         
         {/* LEFT COLUMN: Role, Description, and CTA Button */}
-        <div className="order-2 md:order-1 md:col-span-4 pb-4 md:pb-16 text-left">
+        <div className="order-2 md:order-1 md:col-span-4 pb-4 md:pb-12 text-left">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] sm:text-xs font-mono uppercase tracking-wider mb-3 sm:mb-4 border border-slate-200/60">
             <Cpu className="w-3.5 h-3.5 text-emerald-600" />
             <span>ECE • CGPA 9.3</span>
@@ -84,37 +84,21 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
           </div>
         </div>
 
-        {/* CENTER COLUMN: Clean Portrait seamlessly blending into white background */}
+        {/* CENTER COLUMN: Clean Portrait seamlessly blending into white background (No hidden words behind) */}
         <div className="order-1 md:order-2 md:col-span-4 flex justify-center items-end relative overflow-visible pt-2 md:pt-0">
-          
-          {/* Subtle halo glow behind portrait */}
-          <div className="absolute -bottom-8 w-60 h-60 sm:w-80 sm:h-80 bg-slate-100 rounded-full blur-2xl -z-10 pointer-events-none opacity-80" />
-
-          {/* Floating technical tag #1 - Hidden on small mobile to prevent clutter */}
-          <div className="hidden sm:flex absolute left-0 top-1/4 items-center space-x-2 px-3 py-1.5 rounded-full bg-white/95 border border-slate-200 shadow-pill text-xs font-mono text-slate-700 backdrop-blur-md animate-pulse">
-            <Radio className="w-3.5 h-3.5 text-emerald-500" />
-            <span>ESP32 • 240MHz</span>
-          </div>
-
-          {/* Floating technical tag #2 */}
-          <div className="hidden sm:flex absolute right-0 top-1/3 items-center space-x-2 px-3 py-1.5 rounded-full bg-white/95 border border-slate-200 shadow-pill text-xs font-mono text-slate-700 backdrop-blur-md">
-            <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-            <span>Verilog HDL</span>
-          </div>
-
-          {/* The High-Resolution Portrait Photo - responsive width */}
-          <div className="relative w-52 xs:w-60 sm:w-72 md:w-80 lg:w-96 max-w-full">
+          {/* The High-Resolution Portrait Photo */}
+          <div className="relative w-56 xs:w-64 sm:w-72 md:w-80 lg:w-96 max-w-full z-10">
             <img
               src={portraitImg}
               alt="Thavanesh D - Electronics and Communication Engineer"
-              className="w-full h-auto object-contain mx-auto drop-shadow-sm select-none pointer-events-none transform transition-transform duration-700 hover:scale-[1.02]"
+              className="w-full h-auto object-contain mx-auto select-none pointer-events-none transform transition-transform duration-700 hover:scale-[1.01]"
               loading="eager"
             />
           </div>
         </div>
 
         {/* RIGHT COLUMN: Social Links (2x2 grid on mobile, vertical stack on desktop) */}
-        <div className="order-3 md:order-3 md:col-span-4 pb-4 md:pb-16 flex flex-col md:items-end justify-end">
+        <div className="order-3 md:order-3 md:col-span-4 pb-4 md:pb-12 flex flex-col md:items-end justify-end">
           <div className="w-full md:w-auto flex flex-col space-y-2">
             <span className="text-[11px] font-mono uppercase tracking-widest text-slate-400 mb-1 text-left md:text-right block">
               Connect / Profiles
@@ -152,7 +136,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                 title="Click to copy email address"
               >
                 <span className="order-2 md:order-1 truncate">
-                  {copiedEmail ? 'Copied!' : 'Email'}
+                  {copiedEmail ? 'Copied!' : 'Email Address'}
                 </span>
                 {copiedEmail ? (
                   <Check className="w-4 h-4 order-1 md:order-2 text-emerald-600 flex-shrink-0" />
@@ -177,22 +161,6 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
           </div>
         </div>
 
-      </div>
-
-      {/* Bottom Scroll Prompt */}
-      <div className="w-full flex justify-center items-center pt-2">
-        <a
-          href="#about"
-          className="inline-flex flex-col items-center text-slate-400 hover:text-slate-700 transition-colors group"
-          aria-label="Scroll to about section"
-        >
-          <span className="text-[10px] font-mono uppercase tracking-widest mb-1 group-hover:translate-y-0.5 transition-transform">
-            Scroll to Explore
-          </span>
-          <div className="w-5 h-7 sm:h-8 border-2 border-slate-300 rounded-full flex justify-center pt-1 group-hover:border-slate-600 transition-colors">
-            <div className="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce group-hover:bg-slate-800" />
-          </div>
-        </a>
       </div>
     </section>
   );
