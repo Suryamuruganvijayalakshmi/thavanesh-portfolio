@@ -53,43 +53,43 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-24 sm:py-32 bg-surface-50 border-t border-slate-100">
+    <section id="contact" className="py-16 sm:py-24 md:py-32 bg-surface-50 border-t border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         
         {/* Section Header */}
         <div className="max-w-3xl">
-          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-mono text-slate-600 uppercase tracking-wider mb-4 shadow-sm">
+          <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-[11px] sm:text-xs font-mono text-slate-600 uppercase tracking-wider mb-3 sm:mb-4 shadow-sm">
             <MessageSquare className="w-3.5 h-3.5 text-emerald-600" />
             <span>Get in Touch</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-black tracking-tight font-display">
+          <h2 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-extrabold text-brand-black tracking-tight font-display">
             Have an Idea? Let's Engineer It.
           </h2>
 
-          <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+          <p className="mt-3 sm:mt-4 text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed">
             Interested in embedded systems, electronics, robotics, or engineering collaborations? Let's connect.
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className="mt-10 sm:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10">
           
           {/* Left Column: Direct Info & Social Connect */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 space-y-4 sm:space-y-6">
             
             {/* Quick Email Card */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm">
-              <span className="text-xs font-mono uppercase tracking-wider text-slate-400 block mb-2">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-slate-200/90 shadow-sm">
+              <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-400 block mb-1.5 sm:mb-2">
                 Direct Contact Email
               </span>
-              <div className="text-lg font-bold text-brand-black font-mono break-all">
+              <div className="text-base sm:text-lg font-bold text-brand-black font-mono break-all">
                 {emailAddress}
               </div>
 
-              <div className="mt-6 flex flex-wrap gap-3">
+              <div className="mt-5 sm:mt-6 flex flex-col xs:flex-row gap-2.5 sm:gap-3">
                 <a
                   href={`mailto:${emailAddress}`}
-                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-brand-black text-white text-xs font-medium hover:bg-slate-800 transition-all shadow-sm"
+                  className="inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-full bg-brand-black text-white text-xs font-medium hover:bg-slate-800 transition-all shadow-sm"
                 >
                   <Mail className="w-3.5 h-3.5" />
                   <span>Send Email</span>
@@ -98,7 +98,7 @@ export const Contact: React.FC = () => {
 
                 <button
                   onClick={handleCopyEmail}
-                  className="inline-flex items-center space-x-2 px-4 py-2.5 rounded-full border border-slate-200 bg-white text-slate-700 text-xs font-medium hover:bg-slate-50 transition-all"
+                  className="inline-flex items-center justify-center space-x-2 px-4 py-2.5 rounded-full border border-slate-200 bg-white text-slate-700 text-xs font-medium hover:bg-slate-50 transition-all"
                 >
                   {copied ? (
                     <>
@@ -116,8 +116,8 @@ export const Contact: React.FC = () => {
             </div>
 
             {/* Social Network Cards */}
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4">
-              <span className="text-xs font-mono uppercase tracking-wider text-slate-400 block">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 border border-slate-200/90 shadow-sm space-y-3 sm:space-y-4">
+              <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-400 block">
                 Professional Networks
               </span>
 
@@ -125,17 +125,17 @@ export const Contact: React.FC = () => {
                 href="https://linkedin.com/in/thavanesh-d"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 rounded-2xl bg-surface-50 border border-slate-200/70 hover:border-slate-300 transition-all group"
+                className="flex items-center justify-between p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-surface-50 border border-slate-200/70 hover:border-slate-300 transition-all group"
               >
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600">
-                    <LinkedinIcon className="w-5 h-5" />
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600">
+                    <LinkedinIcon className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                   <div>
-                    <span className="text-sm font-bold text-brand-black block group-hover:text-blue-600 transition-colors">
+                    <span className="text-xs sm:text-sm font-bold text-brand-black block group-hover:text-blue-600 transition-colors">
                       LinkedIn Profile
                     </span>
-                    <span className="text-xs text-slate-500 font-mono">
+                    <span className="text-[11px] sm:text-xs text-slate-500 font-mono">
                       in/thavanesh-d
                     </span>
                   </div>
@@ -147,17 +147,17 @@ export const Contact: React.FC = () => {
                 href="https://github.com/YOUR_USERNAME"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 rounded-2xl bg-surface-50 border border-slate-200/70 hover:border-slate-300 transition-all group"
+                className="flex items-center justify-between p-3.5 sm:p-4 rounded-xl sm:rounded-2xl bg-surface-50 border border-slate-200/70 hover:border-slate-300 transition-all group"
               >
                 <div className="flex items-center space-x-3">
-                  <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-800">
-                    <GithubIcon className="w-5 h-5" />
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-800">
+                    <GithubIcon className="w-4 h-4 sm:w-5 sm:h-5" />
                   </div>
                   <div>
-                    <span className="text-sm font-bold text-brand-black block group-hover:text-slate-900 transition-colors">
+                    <span className="text-xs sm:text-sm font-bold text-brand-black block group-hover:text-slate-900 transition-colors">
                       GitHub Repositories
                     </span>
-                    <span className="text-xs text-slate-500 font-mono">
+                    <span className="text-[11px] sm:text-xs text-slate-500 font-mono">
                       github.com/YOUR_USERNAME
                     </span>
                   </div>
@@ -170,8 +170,8 @@ export const Contact: React.FC = () => {
 
           {/* Right Column: Contact Form */}
           <div className="lg:col-span-7">
-            <div className="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm">
-              <h3 className="text-xl font-bold text-brand-black font-display">
+            <div className="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 md:p-10 border border-slate-200/90 shadow-sm">
+              <h3 className="text-lg sm:text-xl font-bold text-brand-black font-display">
                 Send a Direct Message
               </h3>
               <p className="text-xs text-slate-500 mt-1">
@@ -184,10 +184,10 @@ export const Contact: React.FC = () => {
                 </div>
               )}
 
-              <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <form onSubmit={handleSubmit} className="mt-5 sm:mt-6 space-y-3.5 sm:space-y-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
                   <div>
-                    <label className="block text-xs font-mono uppercase tracking-wider text-slate-500 mb-1.5">
+                    <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-500 mb-1">
                       Your Name *
                     </label>
                     <input
@@ -196,12 +196,12 @@ export const Contact: React.FC = () => {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Alex Mercer"
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
+                      className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl border border-slate-200 text-base sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-mono uppercase tracking-wider text-slate-500 mb-1.5">
+                    <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-500 mb-1">
                       Your Email *
                     </label>
                     <input
@@ -210,13 +210,13 @@ export const Contact: React.FC = () => {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="e.g. alex@company.com"
-                      className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
+                      className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl border border-slate-200 text-base sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase tracking-wider text-slate-500 mb-1.5">
+                  <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-500 mb-1">
                     Subject / Discussion Topic
                   </label>
                   <input
@@ -224,12 +224,12 @@ export const Contact: React.FC = () => {
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     placeholder="e.g. Embedded Systems Internship / Project Collaboration"
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
+                    className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl border border-slate-200 text-base sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-mono uppercase tracking-wider text-slate-500 mb-1.5">
+                  <label className="block text-[11px] sm:text-xs font-mono uppercase tracking-wider text-slate-500 mb-1">
                     Your Message *
                   </label>
                   <textarea
@@ -238,20 +238,20 @@ export const Contact: React.FC = () => {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Describe your engineering inquiry, project scope, or opportunity..."
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all resize-none"
+                    className="w-full px-3.5 sm:px-4 py-2.5 sm:py-3 rounded-xl border border-slate-200 text-base sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-black/20 focus:border-brand-black transition-all resize-none"
                   />
                 </div>
 
-                <div className="pt-2">
+                <div className="pt-1 sm:pt-2">
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-8 py-3.5 rounded-full bg-brand-black text-white text-sm font-medium hover:bg-slate-800 transition-all shadow-md active:scale-95 group disabled:opacity-50"
+                    className="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-7 py-3 rounded-full bg-brand-black text-white text-xs sm:text-sm font-medium hover:bg-slate-800 transition-all shadow-md active:scale-95 group disabled:opacity-50"
                   >
                     <span>{isSubmitting ? 'Opening Mail Client...' : 'Send Message via Mailto'}</span>
-                    <Send className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+                    <Send className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                   </button>
-                  <span className="block mt-2 text-[11px] font-mono text-slate-400">
+                  <span className="block mt-2 text-[10px] sm:text-[11px] font-mono text-slate-400">
                     * Uses verified system mail client fallback. No spoofed server submissions.
                   </span>
                 </div>
